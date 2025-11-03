@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Florence</title>
+    <link rel="shortcut icon" href="lotus.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header>
+
+        <div class="nav" onclick="toggleMenu()">☰</div>
+    
+        <a href="#" class="logo">Florence </a>
+
+        <ul id="menu">
+            <li>
+                <a href="#home1" class="active">Home</a>
+            </li>
+            <li>
+                <a href="#sobre">Sobre</a>
+            </li>
+            <li>
+                <a href="#loja">Loja</a>
+            </li>
+            <li>
+                <a href="#opine">Opine</a>
+            </li>
+        </ul>
+
+        <i class="bi bi-person-circle" id="form-open"></i>
+        <i class="bi bi-bag-heart-fill" id="cart-icon"></i>
+        
+        <div class="cart">
+            <h2 class="cart-title">Seu Carrinho</h2>
+            <div class="cart-content">
+
+                <div class="cart-box">
+                    <img width="100px" src="pink-white-rose.jpg" alt="" class="cart-img">
+                    <div class="detail-box">
+                        <div class="cart-product-title">Vaso de Rosas Claras</div>
+                        <div class="cart-price">$30.00</div>
+                        <input type="number" value="1" class="cart-quantity">
+                    </div>
+
+                    <i class='bi bi-trash cart-remove'></i>
+
+                </div>
+
+            </div>
+
+            <div class="total">
+                <div class="total-title">Total</div>
+                <div class="total-price">$0</div>
+            </div>
+
+            <button type="button" class="btn-buy">Finalizar compra</button>
+        
+            <i class="bi bi-x" id="close-cart"></i> 
+        </div>
+
+    </header>
+
+    <section class="home1" id="home1">
+        
+        <div class="content">
+            <h3>Flores Naturais</h3>
+            <span>Flores que encantam, aromas que inspiram!</span>
+            <a href="#loja" class="btn" >Compre agora</a>
+        </div>
+    </section>
+
+    <section class="home">
+        <div class="form_container">
+            <i class="bi bi-x form_close"></i>
+            <div class="form login_form">
+                <form action="#">
+                  <h2>Login</h2>
+
+                  <div class="input-box">
+                    <input type="email" placeholder="Digite seu email" required />
+                    <i class="bi bi-envelope-fill email"></i>
+                  </div>
+                  <div class="input-box">
+                    <input type="password" placeholder="Digite sua senha" required />
+                    <i class="bi bi-person-fill-lock password"></i>
+                    <i class="bi bi-eye-slash pw_hide"></i>
+                  </div>
+
+                  <div class="option_field">
+                    <span class="checkbox">
+                        <input type="checkbox">
+                        <label for="check">Mantenha-me conectado</label>
+                    </span>
+                    <a href="#" class="forgot_pw">Esqueci minha senha</a>
+                  </div>
+
+                  <button class="button">Entrar</button>
+
+                  <div class="login_singup">
+                    Não possui uma conta? <a href="#" id="signup">Cadastrar-se</a>
+                  </div>
+                </form>  
+            </div>
+
+            <!--Segunda parte-->
+            <div class="form signup_form">
+                <form action="#">
+                  <h2>Cadastrar-se</h2>
+
+                  <div class="input-box">
+                    <input type="email" placeholder="Digite seu email" required />
+                    <i class="bi bi-envelope-fill email"></i>
+                  </div>
+                  <div class="input-box">
+                    <input type="password" placeholder="Crie sua senha" required />
+                    <i class="bi bi-eye-slash pw_hide2"></i>
+                    <i class="bi bi-person-fill-lock password2"></i>
+
+                  </div>
+
+                  <div class="input-box">
+                    <input type="password" placeholder="Confirme sua senha" required />
+                    <i class="bi bi-eye-slash pw_hide2"></i>
+                    <i class="bi bi-person-fill-lock password2"></i>
+
+                    
+                  </div>
+
+                  <button class="button">Cadastre-se</button>
+
+                  <div class="login_singup">
+                    Já possui uma conta? <a href="#" id="login">Entrar</a>
+                  </div>
+                </form>  
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="sobre" id="sobre">
+        <h1 class="head" > <span> Sobre </span> Nós</h1>
+        <div class="row">
+            <div class="video-container">
+                <video src="videoplayback.mp4" loop autoplay muted></video>
+                <h3>Melhores vendedores de flores</h3>
+            </div>
+
+            <div class="content">
+                <h3>Quem somos?</h3>
+                <p>Nosso grupo é formado por  Thaíssa, Ana Julia Melo, Jessica, Ana Júlia Souza, Sophia, Karine e Tiago estudamos no         instituto federal de São Paulo campus Cubatão, e realizamos um site sobre floricultura pois além de ser um interesse geral do grupo, também é um tema fácil e bonito de se trabalhar. 
+                    Somos 7 estudantes muito dedicados, esforçados e sempre gostamos 
+                    de mostrar nosso melhor independente da dificuldade. Nesse site tentamos mostrar todos nossos conhecimentos adquiridos nas aulas de Pratica de laboratório, onde aprendemos estruturas como html, CSS e javascript. 
+                    Este site foi uma oportunidade muito interessante de aprendermos a usar os conhecimentos de forma prática e também foi muito importante pois adquirimos outros conceitos que não foram passados em aula. 
+                    Gostamos muito de realizá-lo pois além de aprendermos coisas novas, colocamos muito da nossa criatividade em prática e aprendemos a lidar um com outro, dividir tarefas e o mais importante a ter responsabilidade e comprometimento. 
+                    <strong>Aqui temos alguns motivos para nos <span>escolher: </span></strong></p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="icons-container" id="motivos">
+
+
+        <div>
+            <img src="entrega-gratis.png" alt="">
+            <div class="info">
+                <h3>Frete grátis</h3>
+                <span>para todo o país</span>
+            </div>
+        </div>
+
+        <div>
+            <img width="100px" src="dinheiro-de-volta.png" alt="">
+            <div class="info">
+                <h3>Seu dinhero volta</h3>
+                <span>cashback de ate 25% </span>
+            </div>
+        </div>
+        
+        <div>
+            <img src="voucher-de-presente.png" alt="">
+            <div class="info">
+                <h3>Ofertas e cupons</h3>
+                <span>toda semana</span>
+            </div>
+        </div>
+        
+        <div>
+            <img src="cartoes-de-credito.png" alt="">
+            <div class="info">
+                <h3>Pagamento seguro</h3>
+                <span>informações restritas</span>
+            </div>
+        </div>
+
+    </section>
+
+    
+        <h1 class="tabela-title"><span>Tabela de preços</span></h1>
+        <section class="tabela-responsiva">
+            <table class="table table-striped table-hover table-bordered table-sm align-middle text-center caption-top table-responsive">
+            
+                <thead>
+                  <tr>
+                    <th rowspan="2">Descrição</th>
+                    <th class="colspan" colspan="8">Flores</th>
+                  </tr>
+                  <tr>
+            
+                        <th>Rosa</th>
+                        <th>Tulipa</th>
+                        <th>Irís</th>
+                        <th>Orquídea</th>
+                        <th>Amarílis</th>
+                        <th>Margarida</th>
+                        <th>Hortênsia</th>
+                        <th>Peônias</th>
+                    </tr>
+                </thead>
+                <tbody class="table-group-divider">
+                    <tr>
+                        <td>Buquê c/12 Flores</td>
+                        <td>$ 160.00</td>
+                        <td>$ 300.00</td>
+                        <td>$ 180.00</td>
+                        <td>$ 320.00</td>
+                        <td>$ 250.00</td>
+                        <td>$ 100.00</td>
+                        <td>$ 400.00</td>
+                        <td>$ 300.00</td>
+                    </tr>
+                    <tr>
+                        <td>Buquê c/06 Flores</td>
+                        <td>$ 95.00</td>
+                        <td>$ 160.00</td>
+                        <td>$ 100.00</td>
+                        <td>$ 250.00</td>
+                        <td>$ 120.00</td>
+                        <td>$ 50.00</td>
+                        <td>$ 150.00</td>
+                        <td>$ 180.00</td>
+                    </tr>
+             
+                    <tr>
+                        <td>Flor Unidade</td>
+                        <td>$ 15.00</td>
+                        <td>$ 20.00</td>
+                        <td>$ 25.00</td>
+                        <td>$ 60.00</td>
+                        <td>$ 20.00</td>
+                        <td>$ 6.00</td>
+                        <td>$ 30.00</td>
+                        <td>$ 40.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>Vaso de Flor</td>
+                        <td>$ 45.00 a $ 90.00</td>
+                        <td>$ 40.00 a $ 80.00</td>
+                        <td>$ 50.00 a $ 90.00</td>
+                        <td>$ 50.00 a $ 100.00</td>
+                        <td>$ 80.00 a $ 150.00</td>
+                        <td>$ 50.00 a $ 100.00</td>
+                        <td>$ 100.00 a $ 200.00</td>
+                        <td>$ 80.00 a $ 100.00</td>
+                    </tr>
+            
+                    <tr>
+                        <td>Arranjo Pequeno(6 a 8 flores)</td>
+                        <td>$ 90.00 a $ 120.00</td>
+                        <td>$ 120.00 a $ 160.00</td>
+                        <td>$ 150.00 a $ 200.00</td>
+                        <td>$ 360.00 a $ 480.00</td>
+                        <td>$ 120.00 a $ 160.00</td>
+                        <td>$ 36.00 a $ 48.00</td>
+                        <td>$ 180.00 a $ 240.00</td>
+                        <td>$ 240.00 a $ 320.00</td>
+                    </tr>
+            
+            
+                    <tr>
+                        <td>Arranjo Médio(9 a 15 flores)</td>
+                        <td>$ 135.00 a $ 225.00</td>
+                        <td>$ 180.00 a $ 300.00</td>
+                        <td>$ 225.00 a $ 375.00</td>
+                        <td>$ 540.00 a $ 900.00</td>
+                        <td>$ 180.00 a $ 300.00</td>
+                        <td>$ 54.00 a $ 90.00</td>
+                        <td>$ 270.00 a $ 450.00</td>
+                        <td>$ 360.00 a $ 600.00</td>
+                    </tr>
+            
+                </tbody>
+                
+                <caption>Flores Naturais</caption>
+            </table>
+                </section>
+            
+
+    <section class="shop-container" id="loja">
+        <h1 class="section-tittle"><span>Produtos</span></h1>
+        <div class="container shop-content">
+            <div class="product-box ">
+                <img src="pink-white-rose.jpg" alt="" class="product-img">
+                <h2 class="product-title">Vaso de Rosas</h2>
+                <span class="price">$75.50</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+            <div class="product-box ">
+                <img src="amarela.png" alt="" class="product-img">
+                <h2 class="product-title">Vaso de Rosas Amarelas</h2>
+                <span class="price">$80.00</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+            <div class="product-box ">
+                <img src="vaso de rosas.png" alt="" class="product-img">
+                <h2 class="product-title">Vaso de Rosas</h2>
+                <span class="price">$80.50</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+            <div class="product-box ">
+                <img src="vaso de orquideas2.jpg" alt="" class="product-img">
+                <h2 class="product-title">Vaso de Orquídeas</h2>
+                <span class="price">$75.00</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+            <div class="product-box ">
+                <img src="hortencias.png" alt="" class="product-img">
+                <h2 class="product-title">Vaso de Hortênsias</h2>
+                <span class="price">$150.00</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+              
+            <div class="product-box ">
+                <img src="iris.png" alt="" class="product-img">
+                <h2 class="product-title">Vaso de íris</h2>
+                <span class="price">$65.00</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+
+              
+            <div class="product-box ">
+                <img src="vaso rosa.png" alt="" class="product-img">
+                <h2 class="product-title">Vaso de Peônias</h2>
+                <span class="price">$85.00</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+
+            <div class="product-box ">
+                <img src="buque de rosas brancas.png" alt="" class="product-img">
+                <h2 class="product-title">Rosas Brancas e íris</h2>
+                <span class="price">$260.00</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+            <div class="product-box ">
+                <img src="buque de tulipas2.png" alt="" class="product-img">
+                <h2 class="product-title">Buquê de Tulipas</h2>
+                <span class="price">$300.00</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+            <div class="product-box ">
+                <img src="buque de rosas2.png" alt="" class="product-img">
+                <h2 class="product-title">Buquê de Rosas Claras</h2>
+                <span class="price">$160.00</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+            <div class="product-box ">
+                <img src="buque de amalis.png" alt="" class="product-img">
+                <h2 class="product-title">Buquê de Amarílis</h2>
+                <span class="price">$140.00</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+            <div class="product-box ">
+                <img src="buque de peonias.png" alt="" class="product-img">
+                <h2 class="product-title">Buquê de Peônias </h2>
+                <span class="price">$300.00	</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+            <div class="product-box ">
+                <img src="margaridas.png" alt="" class="product-img">
+                <h2 class="product-title">Margaridas (Unidade)</h2>
+                <span class="price">$6.00</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+            <div class="product-box ">
+                <img src="amarilis2.png" alt="" class="product-img">
+                <h2 class="product-title">Amarílis (Unidade)</h2>
+                <span class="price">$20.00	</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+
+            <div class="product-box ">
+                <img src="arranjo de peonias.png" alt="" class="product-img">
+                <h2 class="product-title">Arranjo de Peônias</h2>
+                <span class="price">$240.00</span>
+                <i class="bi bi-bag-heart-fill add-cart" id="icon"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="opine" id="opine">
+        <h1 class="heading"> <span> Fale </span> conosco</h1>
+
+        <div class="row">
+
+            <form action="">
+                <input type="text" placeholder="Nome" class="box">
+                <input type="email" placeholder="Email" class="box">
+                <input type="number" placeholder="Que nota você daria para o nosso site?" class="box">
+                <textarea name="" class="box" placeholder="Deixe uma mensagem pra gente!" id="" cols="30" rows="10"></textarea>
+                <textarea name="" class="box" placeholder="O que você acha da nossa floricultura?" id="" cols="30" rows="10"></textarea>
+                <input type="submit" value="Enviar Mensagem" class="btn">
+            </form>
+
+            <div class="image">
+                <img src="Florist-pana.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <div class="box-container">
+
+            <div class="box">
+                <h3>Contato</h3>
+                <a href="#">+55 11 98325-1057</a>
+                <a href="#">@aluno.ifsp.edu.br</a>
+                <a href="https://www.google.com/maps/place/Cubat%C3%A3o,+SP/@-23.8689374,-46.4094238,12z/data=!3m1!4b1!4m6!3m5!1s0x94ce10f2c21f7651:0xaa349e6a7195a8cc!8m2!3d-23.8918211!4d-46.4248391!16zL20vMDN5OGdw?entry=ttu&g_ep=EgoyMDI0MTEyNC4xIKXMDSoASAFQAw%3D%3D">Cubatão, SP - Brasil</a>
+            </div>
+
+            <div class="box">
+                <h3>Redes Sociais</h3>
+                <a href="https://www.instagram.com/ifspcubatao?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D">Instagram: @ifspcubatao</a>
+                <a href="https://www.facebook.com/ifspcubatao/?locale=pt_BRs">Facebook: IFSP - Campus Cubatão</a>
+            </div>
+
+            <div class="box">
+                <h3>QR Code</h3>
+                <img class="qrcode" src="qrcode.jpg" alt="">
+            </div>
+
+        <h3 class="ib"> Criado por <span> Sophia Leal, Ana Julia Souza, Ana Julia Melo, Tiago Gois, Karine Melo, Thaissa Messias, Jéssica Silva</span> | Todos os Direitos Reservados.</h3>
+    </section>
+
+</body>
+</html>
